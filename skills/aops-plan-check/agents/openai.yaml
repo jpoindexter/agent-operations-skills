@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate a model-generated execution plan"
+  short_description: "Validate a model-generated execution plan"
+  default_prompt: "Use $aops-plan-check to check a proposed sequence of actions against actual capabilities, prerequisites and limits before dispatch."

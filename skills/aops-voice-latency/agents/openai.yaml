@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measure conversational latency"
+  short_description: "Measure conversational latency"
+  default_prompt: "Use $aops-voice-latency to locate delay between end of speech and first audible response in a voice system."

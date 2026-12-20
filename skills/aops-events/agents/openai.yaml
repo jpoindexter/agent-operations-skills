@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design an agent event stream"
+  short_description: "Design an agent event stream"
+  default_prompt: "Use $aops-events to define the contract between a running agent and an interface that must reconnect or receive controls."

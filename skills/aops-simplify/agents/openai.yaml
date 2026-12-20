@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retire obsolete agent scaffolding"
+  short_description: "Retire obsolete agent scaffolding"
+  default_prompt: "Use $aops-simplify to determine whether a newer native capability can safely replace custom agent coordination or parsing logic."

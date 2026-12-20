@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scope a service identity"
+  short_description: "Scope a service identity for an agent task"
+  default_prompt: "Use $aops-identity to prevent an agent or delegated worker from acting with the wrong principal or tenant authority."

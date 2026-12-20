@@ -1,0 +1,4 @@
+interface:
+  display_name: "Protect evaluation independence"
+  short_description: "Protect evaluation independence"
+  default_prompt: "Use $aops-holdout to detect benchmark contamination and prevent test cases from becoming prompt examples or training material."

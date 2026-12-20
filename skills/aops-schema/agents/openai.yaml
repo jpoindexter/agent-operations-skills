@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate structured agent output"
+  short_description: "Validate structured agent output"
+  default_prompt: "Use $aops-schema to reject malformed or internally inconsistent machine-readable responses before routing work."

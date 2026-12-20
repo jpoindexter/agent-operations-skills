@@ -1,0 +1,4 @@
+interface:
+  display_name: "Isolate computer-use sessions"
+  short_description: "Isolate computer-use sessions"
+  default_prompt: "Use $aops-session to prevent browser or desktop automation from leaking session state across users and jobs."

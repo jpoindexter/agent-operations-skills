@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decide if an agent is warranted"
+  short_description: "Decide if an agent is warranted"
+  default_prompt: "Use $aops-fit to screen a recurring request for automation before investing in an agent."

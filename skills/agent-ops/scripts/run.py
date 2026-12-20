@@ -38,13 +38,26 @@ def card(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("job", nargs="?", help="Short job name. Omit to list jobs.")
+    parser.add_argument("--find", metavar="WORDS", help="List jobs matching all terms in their name, title or description")
     parser.add_argument("--studio", action="store_true", help="Print one JSON instruction card")
     args = parser.parse_args()
     choices = jobs()
+    if args.find is not None and (args.job or args.studio or not args.find.strip()):
+        parser.error("--find needs search words and cannot be combined with a job or --studio")
     if not args.job and not args.studio:
+        terms = (args.find or "").casefold().split()
+        matches = 0
         for name, path in choices.items():
-            print(f"{name:16} {card(path)['title']}")
+            title = card(path)["title"]
+            description = path.read_text().split("---", 2)[1]
+            if all(word in f"{name} {title} {description}".casefold() for word in terms):
+                print(f"{name:22} {title}")
+                matches += 1
+        if not matches:
+            parser.error("No job matched all terms. Try fewer words.")
         return
+    if args.job:
+        args.job = args.job.removeprefix("$").removeprefix("aops-")
     if args.job not in choices:
         parser.error("Choose one of " + ", ".join(choices))
     path = choices[args.job]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show available agent capabilities"
+  short_description: "Show available agent capabilities"
+  default_prompt: "Use $aops-discover to explain what an agent can do here using actual permissions, tools and input constraints."

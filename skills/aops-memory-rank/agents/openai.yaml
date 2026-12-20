@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test how memories rank over time"
+  short_description: "Test how memories rank over time"
+  default_prompt: "Use $aops-memory-rank to decide how relevance, age and frequency should affect recall among already eligible memories."

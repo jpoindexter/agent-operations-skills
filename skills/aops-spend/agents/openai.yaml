@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconcile delegated execution costs"
+  short_description: "Reconcile delegated execution costs"
+  default_prompt: "Use $aops-spend to compute observed cost, outstanding exposure and safe remaining capacity across related workers."

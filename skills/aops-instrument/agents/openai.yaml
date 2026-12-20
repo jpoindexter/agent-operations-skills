@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instrument agent spans and metrics"
+  short_description: "Instrument agent spans and metrics"
+  default_prompt: "Use $aops-instrument to design low-disclosure telemetry that connects tool attempts, worker calls and final outcomes."

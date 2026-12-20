@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check an agent service package"
+  short_description: "Check an agent service package"
+  default_prompt: "Use $aops-service-package to qualify the reproducibility of an agent service package across its API, worker and state dependencies."

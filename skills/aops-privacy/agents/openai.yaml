@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minimize sensitive agent output"
+  short_description: "Minimize sensitive agent output"
+  default_prompt: "Use $aops-privacy to check a response, log or shared artifact for unnecessary disclosure before release."

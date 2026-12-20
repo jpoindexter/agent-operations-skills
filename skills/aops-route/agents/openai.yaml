@@ -1,0 +1,4 @@
+interface:
+  display_name: "Route a request to one owner"
+  short_description: "Route a request to one owner"
+  default_prompt: "Use $aops-route to choose a responsible worker for ambiguous intake using capability and scope evidence."

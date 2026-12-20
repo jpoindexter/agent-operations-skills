@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit model and executor separation"
+  short_description: "Audit model and executor separation"
+  default_prompt: "Use $aops-runtime-boundary to find effects that bypass external policy checks in an agent harness."

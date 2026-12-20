@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run a bounded writer and critic exchange"
+  short_description: "Run a bounded writer and critic exchange"
+  default_prompt: "Use $aops-critic to review a draft against a fixed brief and send actionable defects back to its author."

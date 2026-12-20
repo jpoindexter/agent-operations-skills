@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design a duplicate-safe effect"
+  short_description: "Design a duplicate-safe effect"
+  default_prompt: "Use $aops-idempotency to prevent repeated deliveries or concurrent attempts from applying one business effect twice."

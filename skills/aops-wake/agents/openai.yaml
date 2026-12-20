@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose an event source or timer"
+  short_description: "Choose an event source or timer"
+  default_prompt: "Use $aops-wake to design how a recurring worker learns that something changed without unnecessary model calls."

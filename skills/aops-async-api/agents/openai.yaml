@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expose durable asynchronous jobs"
+  short_description: "Expose durable asynchronous jobs"
+  default_prompt: "Use $aops-async-api to design a request and status API for work that outlives a client connection."

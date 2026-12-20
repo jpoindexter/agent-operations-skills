@@ -1,0 +1,4 @@
+interface:
+  display_name: "Set a worker scaling threshold"
+  short_description: "Set a worker scaling threshold"
+  default_prompt: "Use $aops-worker-scale to determine when to add workers and what state must leave an individual process first."

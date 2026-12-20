@@ -1,0 +1,4 @@
+interface:
+  display_name: "Calibrate an agent role description"
+  short_description: "Calibrate an agent role description"
+  default_prompt: "Use $aops-persona to test whether an assigned persona changes uncertainty, unsupported guesses or willingness to escalate."

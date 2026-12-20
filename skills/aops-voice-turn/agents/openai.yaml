@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handle a spoken interruption"
+  short_description: "Handle a spoken interruption"
+  default_prompt: "Use $aops-voice-turn to design a real-time voice turn boundary when the speaker interrupts or corrects the agent."

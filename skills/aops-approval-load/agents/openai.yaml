@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measure unnecessary interruptions"
+  short_description: "Measure unnecessary interruptions"
+  default_prompt: "Use $aops-approval-load to identify repeated approval requests that consume owner time without improving safety."

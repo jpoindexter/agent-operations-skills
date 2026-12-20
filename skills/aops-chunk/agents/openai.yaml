@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare documents for retrieval"
+  short_description: "Prepare documents for retrieval"
+  default_prompt: "Use $aops-chunk to split source documents into retrievable units while keeping context and citation anchors intact."

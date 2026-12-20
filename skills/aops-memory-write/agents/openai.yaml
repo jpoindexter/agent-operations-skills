@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review a proposed memory update"
+  short_description: "Review a proposed memory update"
+  default_prompt: "Use $aops-memory-write to decide whether an observation should create, revise, expire or leave unchanged a durable fact."

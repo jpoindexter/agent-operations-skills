@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turn a failure into a regression case"
+  short_description: "Turn a failure into a regression case"
+  default_prompt: "Use $aops-lessons to capture an incident as a narrow repeatable check before changing shared procedures."

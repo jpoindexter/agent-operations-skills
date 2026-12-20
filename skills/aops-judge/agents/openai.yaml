@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualify a semantic evaluator"
+  short_description: "Qualify a semantic evaluator"
+  default_prompt: "Use $aops-judge to check whether an independent AI or human reviewer reliably scores nuanced outputs."

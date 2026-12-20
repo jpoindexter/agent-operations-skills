@@ -1,0 +1,4 @@
+interface:
+  display_name: "Load agent skills on demand"
+  short_description: "Load agent skills on demand"
+  default_prompt: "Use $aops-skill-loader to build or audit a registry that discovers skills without executing untrusted instructions at startup."

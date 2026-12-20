@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualify a framework against a real job"
+  short_description: "Qualify a framework against a real job"
+  default_prompt: "Use $aops-framework to evaluate whether adopting a framework closes a verified engineering gap in an existing agent system."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preserve workflow compatibility"
+  short_description: "Preserve workflow compatibility"
+  default_prompt: "Use $aops-workflow-version to resume saved work after workflow code or state definitions change."

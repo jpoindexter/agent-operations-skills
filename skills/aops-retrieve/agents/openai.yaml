@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose search and reranking failures"
+  short_description: "Diagnose search and reranking failures"
+  default_prompt: "Use $aops-retrieve to improve retrieval when plausible results omit the precise supporting passage."

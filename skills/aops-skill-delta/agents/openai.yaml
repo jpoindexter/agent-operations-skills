@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revise one skill from feedback"
+  short_description: "Revise one skill from feedback"
+  default_prompt: "Use $aops-skill-delta to edit a single failing skill while preserving successful behaviors and routing boundaries."

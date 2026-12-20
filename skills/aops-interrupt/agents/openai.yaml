@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pause or redirect active work"
+  short_description: "Pause or redirect active work"
+  default_prompt: "Use $aops-interrupt to process a correction, cancellation or reassignment while a worker is still running."

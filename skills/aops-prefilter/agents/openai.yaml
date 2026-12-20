@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measure what a cheap filter misses"
+  short_description: "Measure what a cheap filter misses"
+  default_prompt: "Use $aops-prefilter to audit a keyword or rule filter before using it to reduce expensive document analysis."

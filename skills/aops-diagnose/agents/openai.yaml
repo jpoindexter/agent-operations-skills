@@ -1,0 +1,4 @@
+interface:
+  display_name: "Localize an agent failure"
+  short_description: "Localize an agent failure"
+  default_prompt: "Use $aops-diagnose to determine whether a failure belongs to context, tooling, orchestration, evaluation or the model."

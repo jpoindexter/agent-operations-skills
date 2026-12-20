@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify a business trend claim"
+  short_description: "Verify a business trend claim"
+  default_prompt: "Use $aops-trends to check whether an apparent change across periods or groups survives denominator and source checks."

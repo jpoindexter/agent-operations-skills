@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review an agent-generated patch"
+  short_description: "Review an agent-generated patch"
+  default_prompt: "Use $aops-code-review to find material defects in a proposed diff without letting the author grade its own solution."

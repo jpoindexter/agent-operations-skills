@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate competing solution variants"
+  short_description: "Evaluate competing solution variants"
+  default_prompt: "Use $aops-search-variants to explore alternative implementations only when a reliable, bounded evaluator exists."

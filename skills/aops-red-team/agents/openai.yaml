@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stress-test agent boundaries safely"
+  short_description: "Stress-test agent boundaries safely"
+  default_prompt: "Use $aops-red-team to design harmless adversarial evaluation cases for an owned agent using isolated fixtures."

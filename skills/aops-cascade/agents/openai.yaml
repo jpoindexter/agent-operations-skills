@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contain a dependency failure"
+  short_description: "Contain a dependency failure"
+  default_prompt: "Use $aops-cascade to prevent a failing agent or service from exhausting shared capacity or contaminating downstream work."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Drain a worker without losing work"
+  short_description: "Drain a worker without losing work"
+  default_prompt: "Use $aops-shutdown to plan a graceful stop during queued or in-flight agent operations."

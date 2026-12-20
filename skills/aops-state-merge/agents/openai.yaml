@@ -1,0 +1,4 @@
+interface:
+  display_name: "Merge concurrent workflow updates"
+  short_description: "Merge concurrent workflow updates"
+  default_prompt: "Use $aops-state-merge to resolve conflicting writes to shared agent state without losing facts or silently overwriting owner edits."

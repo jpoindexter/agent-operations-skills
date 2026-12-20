@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bound escalation between models"
+  short_description: "Bound escalation between models"
+  default_prompt: "Use $aops-model-escalation to design a quality-triggered second model attempt for a read-only task under an existing authorization."

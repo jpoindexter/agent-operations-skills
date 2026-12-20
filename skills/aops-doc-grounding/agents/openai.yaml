@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace factual claims to their sources"
+  short_description: "Trace factual claims to their sources"
+  default_prompt: "Use $aops-doc-grounding to check a generated narrative for unsupported promises, missing qualifications and altered facts."

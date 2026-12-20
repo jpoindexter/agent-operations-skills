@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compose reliable stop conditions"
+  short_description: "Compose reliable stop conditions"
+  default_prompt: "Use $aops-termination to specify precedence among task success, stop requests, budget limits and no-progress detection."

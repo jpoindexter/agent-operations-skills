@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turn evaluation failures into a repair queue"
+  short_description: "Turn evaluation failures into a repair queue"
+  default_prompt: "Use $aops-evaluation-backlog to decide which agent failures should change the roadmap and which belong in test maintenance."

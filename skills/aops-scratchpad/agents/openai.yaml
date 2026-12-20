@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maintain a resumable task notebook"
+  short_description: "Maintain a resumable task notebook"
+  default_prompt: "Use $aops-scratchpad to keep short-lived working state separate from permanent company memory across sessions."

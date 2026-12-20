@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use a specialist as a scoped tool"
+  short_description: "Use a specialist as a scoped tool"
+  default_prompt: "Use $aops-delegate-tool to ask for narrow expertise while keeping the parent agent responsible for the decision."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decide whether model training is warranted"
+  short_description: "Decide whether model training is warranted"
+  default_prompt: "Use $aops-tuning-decision to distinguish a residual model limitation from a fixable workflow defect before proposing a training project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate a reusable source cache"
+  short_description: "Validate a reusable source cache"
+  default_prompt: "Use $aops-cache to avoid repeated fetches while preserving source freshness and access controls."

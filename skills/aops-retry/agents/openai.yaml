@@ -1,0 +1,4 @@
+interface:
+  display_name: "Classify failures before retrying"
+  short_description: "Classify failures before retrying"
+  default_prompt: "Use $aops-retry to choose between retry, repair, reconciliation and escalation after a tool failure."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grade the path to a result"
+  short_description: "Grade the path to a result"
+  default_prompt: "Use $aops-trajectory to detect excess work, forbidden actions and lucky success hidden behind a correct final answer."

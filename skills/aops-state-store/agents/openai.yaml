@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualify a durable checkpoint store"
+  short_description: "Qualify a durable checkpoint store"
+  default_prompt: "Use $aops-state-store to check that saved step position, state and ownership survive a process change as a coherent unit."

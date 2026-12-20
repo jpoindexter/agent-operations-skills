@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose a blocked workflow at runtime"
+  short_description: "Diagnose a blocked workflow at runtime"
+  default_prompt: "Use $aops-deadlock to distinguish a circular wait from a valid pause, missing producer or in-flight operation when no task is ready."

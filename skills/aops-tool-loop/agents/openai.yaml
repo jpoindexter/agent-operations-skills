@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implement a bounded tool conversation"
+  short_description: "Implement a bounded tool conversation"
+  default_prompt: "Use $aops-tool-loop to wire a model response to a tool result and back to the same conversation."

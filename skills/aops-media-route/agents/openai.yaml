@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose a media processing path"
+  short_description: "Choose a media processing path"
+  default_prompt: "Use $aops-media-route to route mixed text, images and audio to the least invasive adequate representation."

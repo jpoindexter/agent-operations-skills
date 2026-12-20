@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare a precise approval request"
+  short_description: "Prepare a precise approval request"
+  default_prompt: "Use $aops-approval to bundle a bounded decision for human approval and invalidate consent when the proposed effect changes."

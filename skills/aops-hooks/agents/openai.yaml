@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enforce a repeatable engineering check"
+  short_description: "Enforce a repeatable engineering check"
+  default_prompt: "Use $aops-hooks to move a recurring agent mistake from reminder text to a deterministic workflow hook."

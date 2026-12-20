@@ -1,0 +1,4 @@
+interface:
+  display_name: "Synchronize agent-generated documentation"
+  short_description: "Synchronize agent-generated documentation"
+  default_prompt: "Use $aops-docs to update usage instructions and operational notes against a specific verified software change."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Size and retire execution sandboxes"
+  short_description: "Size and retire execution sandboxes"
+  default_prompt: "Use $aops-sandbox-cost to reduce measured startup and idle costs without weakening isolation between agent runs."

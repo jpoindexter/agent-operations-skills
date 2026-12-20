@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bound worker restart behavior"
+  short_description: "Bound worker restart behavior"
+  default_prompt: "Use $aops-supervisor to specify watchdog behavior for a crashed, intentionally stopped or repeatedly failing worker process."

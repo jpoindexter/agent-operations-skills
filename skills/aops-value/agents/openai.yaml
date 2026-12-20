@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measure the value of delegating a task"
+  short_description: "Measure the value of delegating a task"
+  default_prompt: "Use $aops-value to determine whether an agent reduces owner effort or simply moves work into setup and review."

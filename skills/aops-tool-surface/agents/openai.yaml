@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design tools at the right granularity"
+  short_description: "Design tools at the right granularity"
+  default_prompt: "Use $aops-tool-surface to redesign a confusing or excessively powerful set of agent tools around real tasks."

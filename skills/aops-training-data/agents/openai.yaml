@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screen traces for safe learning"
+  short_description: "Screen traces for safe learning"
+  default_prompt: "Use $aops-training-data to assess whether production traces can inform skill or model improvement without contaminating tests or exposing private content."

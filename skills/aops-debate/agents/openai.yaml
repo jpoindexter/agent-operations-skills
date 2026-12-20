@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resolve conflicting recommendations"
+  short_description: "Resolve conflicting recommendations"
+  default_prompt: "Use $aops-debate to adjudicate disagreement between specialists who propose incompatible answers."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assess readiness to widen access"
+  short_description: "Assess readiness to widen access"
+  default_prompt: "Use $aops-rollout to evaluate agent rollout readiness against unresolved risk, ownership and recovery evidence."

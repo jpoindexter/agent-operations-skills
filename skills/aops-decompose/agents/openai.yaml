@@ -1,0 +1,4 @@
+interface:
+  display_name: "Break an objective into dependent jobs"
+  short_description: "Break an objective into dependent jobs"
+  default_prompt: "Use $aops-decompose to convert an approved outcome into a dependency map of independently verifiable pieces."

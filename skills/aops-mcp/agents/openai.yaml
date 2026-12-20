@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review an MCP tool integration"
+  short_description: "Review an MCP tool integration"
+  default_prompt: "Use $aops-mcp to define the contract and lifecycle of a model context protocol client and server connection."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare two prompt revisions"
+  short_description: "Compare two prompt revisions"
+  default_prompt: "Use $aops-prompt-regression to determine whether an instruction edit improved behavior across a fixed evaluation set."

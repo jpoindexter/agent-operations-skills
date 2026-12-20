@@ -1,0 +1,4 @@
+interface:
+  display_name: "Order policy checks around tool calls"
+  short_description: "Order policy checks around tool calls"
+  default_prompt: "Use $aops-middleware to design interceptors for request validation, execution, result inspection and audit logging."

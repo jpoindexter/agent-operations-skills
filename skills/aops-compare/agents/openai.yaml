@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run a paired agent comparison"
+  short_description: "Run a paired agent comparison"
+  default_prompt: "Use $aops-compare to compare two agent designs on equivalent tasks without changing the scoring standard."

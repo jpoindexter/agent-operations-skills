@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage a shared agent conversation"
+  short_description: "Manage a shared agent conversation"
+  default_prompt: "Use $aops-group-turn to control speaker selection and completion in a collaborative multi-agent thread."

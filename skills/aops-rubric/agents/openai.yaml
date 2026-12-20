@@ -1,0 +1,4 @@
+interface:
+  display_name: "Convert expert judgment into a rubric"
+  short_description: "Convert expert judgment into a rubric"
+  default_prompt: "Use $aops-rubric to translate tacit reviewer criteria into repeatable grading rules for varied legitimate outputs."

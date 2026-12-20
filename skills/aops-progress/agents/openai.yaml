@@ -1,0 +1,4 @@
+interface:
+  display_name: "Judge whether a step made progress"
+  short_description: "Judge whether a step made progress"
+  default_prompt: "Use $aops-progress to detect stalled reasoning after an agent step and choose continuation, replanning or a stop."

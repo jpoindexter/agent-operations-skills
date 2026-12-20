@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose the right improvement mechanism"
+  short_description: "Choose the right improvement mechanism"
+  default_prompt: "Use $aops-promotion to decide whether an agent failure needs a prompt edit, a tool change, a runtime guard or model-level learning."

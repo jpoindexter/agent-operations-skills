@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claim complete inbound work"
+  short_description: "Claim complete inbound work"
+  default_prompt: "Use $aops-intake to process file or webhook arrivals without losing, duplicating or misrouting records."

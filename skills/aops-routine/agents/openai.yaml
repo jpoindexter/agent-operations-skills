@@ -1,0 +1,4 @@
+interface:
+  display_name: "Specify a predictable routine"
+  short_description: "Specify a predictable routine"
+  default_prompt: "Use $aops-routine to replace model discretion with a bounded sequence when the order and allowed exceptions are known."

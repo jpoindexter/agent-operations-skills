@@ -1,0 +1,4 @@
+interface:
+  display_name: "Combine independent specialist reviews"
+  short_description: "Combine independent specialist reviews"
+  default_prompt: "Use $aops-fanout-review to integrate parallel review findings into a single actionable defect list without losing minority concerns."

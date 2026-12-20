@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a document coding scheme"
+  short_description: "Build a document coding scheme"
+  default_prompt: "Use $aops-classify to turn messy records into consistent categories and auditable extracted fields."

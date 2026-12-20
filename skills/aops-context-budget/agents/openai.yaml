@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fit evidence into a context window"
+  short_description: "Fit evidence into a context window"
+  default_prompt: "Use $aops-context-budget to budget an agent request when tool traces, long documents or repeated instructions exceed available context."

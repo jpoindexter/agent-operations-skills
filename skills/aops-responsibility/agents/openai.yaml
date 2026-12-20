@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review aggregate agent impact"
+  short_description: "Review aggregate agent impact"
+  default_prompt: "Use $aops-responsibility to identify harms and accountability gaps created by many individually permitted actions."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Identify the answer being graded"
+  short_description: "Identify the answer being graded"
+  default_prompt: "Use $aops-extract-answer to find the authoritative answer in a transcript with tool results, drafts and multiple speakers."

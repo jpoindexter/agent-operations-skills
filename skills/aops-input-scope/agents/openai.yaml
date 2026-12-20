@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check the scope of an incoming request"
+  short_description: "Check the scope of an incoming request"
+  default_prompt: "Use $aops-input-scope to decide which parts of an incoming user request an agent may handle before retrieval or dispatch."

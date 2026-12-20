@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design review for an absent owner"
+  short_description: "Design review for an absent owner"
+  default_prompt: "Use $aops-async-review to adapt an interactive job to run while the owner is away without making hidden decisions."

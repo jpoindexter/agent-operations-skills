@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose where an instruction belongs"
+  short_description: "Choose where an instruction belongs"
+  default_prompt: "Use $aops-instruction-home to decide whether a recurring instruction belongs in project rules, a workflow, a skill or an enforced check."

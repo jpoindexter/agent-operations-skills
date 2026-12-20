@@ -1,0 +1,4 @@
+interface:
+  display_name: "Allocate reasoning effort by task"
+  short_description: "Allocate reasoning effort by task"
+  default_prompt: "Use $aops-effort to choose when additional model reasoning is worth its delay and cost within an approved route."

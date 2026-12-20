@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan iterative evidence retrieval"
+  short_description: "Plan iterative evidence retrieval"
+  default_prompt: "Use $aops-research-loop to decide whether another search can resolve a specific unanswered question within an approved corpus."

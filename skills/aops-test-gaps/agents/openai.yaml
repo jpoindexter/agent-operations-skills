@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find missing behavioral tests"
+  short_description: "Find missing behavioral tests"
+  default_prompt: "Use $aops-test-gaps to audit coverage of agent branches that line coverage and happy-path tests can miss."

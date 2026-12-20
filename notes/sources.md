@@ -14,6 +14,6 @@ The page references in each skill use **one-based PDF positions**, including cov
 
 ## Method and limits
 
-Screened the text layer of all 740 PDF positions, mapped numbered chapters using embedded outlines, and examined selected passages. Local Unlimited OCR was used on five selected positions including diagram pages. One opening page produced no OCR text. Native text and the title page supplied bibliographic details. The [coverage map](coverage.md) traces all 37 numbered chapters to jobs. Front matter, bibliography, glossary and index were not treated as separate procedures.
+The expanded release used local Unlimited OCR on every page of both files and checked the results against their embedded text. The [extraction audit](extraction-audit.md) records how page coverage, token overlap and diminishing returns were measured. The [coverage map](coverage.md) traces all 37 numbered chapters, the epilogue, conclusion and appendices to the procedures they informed.
 
-These notes do not claim a line-by-line review of every page or behavioral validation of every pattern. Check the underlying work for detail on a particular pattern. Do not contribute book files, copied passages, screenshots or private run logs.
+Automated screening covered every page. Close reading and visual review were selective. Keep the PDFs, extracted text, screenshots, intermediate files and private logs out of contributions.

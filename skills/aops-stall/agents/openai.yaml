@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detect repeated failures across attempts"
+  short_description: "Detect repeated failures across attempts"
+  default_prompt: "Use $aops-stall to recognize a stalled correction loop despite changing logs or rewritten responses."

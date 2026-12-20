@@ -10,7 +10,7 @@ Resume a durable workflow after a crash, ambiguous tool response or failed hando
 ## Procedure
 
 1. Store task identity, input version, last verified transition, outstanding intent and receipt separately. Preserve these across process exit.
-2. On recovery, reconcile pending effects with the destination before retrying. Reuse an existing receipt only for the same action and revision.
+2. On recovery, collect every worker attempt for the same operation. Reconcile all pending effects with the destination and require a single current owner before any authorized retry. Reuse an existing receipt only for the same action and revision.
 3. Interrupt after the effect but before recording completion. Repeat recovery and confirm one effect. Fail closed if readback is unavailable.
 
 ## Return

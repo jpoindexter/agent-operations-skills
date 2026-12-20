@@ -1,0 +1,4 @@
+interface:
+  display_name: "Curate prompt demonstrations"
+  short_description: "Curate prompt demonstrations"
+  default_prompt: "Use $aops-examples to select compact examples that teach a decision boundary without leaking test answers."

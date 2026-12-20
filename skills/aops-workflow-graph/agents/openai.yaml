@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate a workflow graph"
+  short_description: "Validate a workflow graph"
+  default_prompt: "Use $aops-workflow-graph to find unreachable jobs, invalid transitions and unsafe joins before running a workflow."

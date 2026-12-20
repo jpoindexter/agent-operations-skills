@@ -1,0 +1,4 @@
+interface:
+  display_name: "Render a proposed agent control safely"
+  short_description: "Render a proposed agent control safely"
+  default_prompt: "Use $aops-declarative-ui to translate a declarative component request into a trusted native UI action."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check provider adapter equivalence"
+  short_description: "Check provider adapter equivalence"
+  default_prompt: "Use $aops-adapter to verify that a provider switch preserves message, tool and error semantics."

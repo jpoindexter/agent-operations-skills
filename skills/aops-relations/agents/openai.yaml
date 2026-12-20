@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose and verify relationship evidence"
+  short_description: "Choose and verify relationship evidence"
+  default_prompt: "Use $aops-relations to handle multi-hop questions where similarity search alone can confuse connected entities."

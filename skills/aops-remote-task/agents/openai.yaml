@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconcile a remote agent task"
+  short_description: "Reconcile a remote agent task"
+  default_prompt: "Use $aops-remote-task to track a long-running delegated task across lost connections and out-of-order agent updates."

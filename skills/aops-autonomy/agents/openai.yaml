@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assign an autonomy level"
+  short_description: "Assign an autonomy level for an agent task"
+  default_prompt: "Use $aops-autonomy to decide which parts of an agent job can run unattended and which require explicit approval."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Specify a delegated purchase mandate"
+  short_description: "Specify a delegated purchase mandate"
+  default_prompt: "Use $aops-purchase to audit the difference between shopping intent, a concrete order and permission to pay."

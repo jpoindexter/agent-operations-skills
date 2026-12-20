@@ -29,7 +29,10 @@ class BundleTests(unittest.TestCase):
     def test_procedures(self):
         route = (SKILLS / "agent-ops/SKILL.md").read_text()
         names = {path.name for path in SKILLS.glob("aops-*")}
-        self.assertEqual(len(names), 30)
+        self.assertGreaterEqual(len(names), 133)
+        self.assertIn(f"{len(names)} practical procedures", (ROOT / "README.md").read_text())
+        self.assertEqual(names, set(re.findall(r"skills/(aops-[a-z-]+)/", (ROOT / "README.md").read_text())))
+        self.assertEqual(names, set(re.findall(r"skills/(aops-[a-z-]+)/", (ROOT / "notes/coverage.md").read_text())))
         self.assertEqual(names, set(re.findall(r"\$(aops-[a-z-]+)", route)))
         listing = self.run_script(RUN).splitlines()
         self.assertEqual({"aops-" + row.split()[0] for row in listing}, names)
@@ -47,6 +50,37 @@ class BundleTests(unittest.TestCase):
                 self.assertTrue(refs)
                 for author, start, end in refs:
                     self.assertTrue(1 <= int(start) <= int(end) <= (400 if author == "Dibia" else 340))
+
+    def test_chapter_index(self):
+        sections = (ROOT / "notes/coverage.md").read_text().split("\n## ")[1:]
+        self.assertEqual(len(sections), 2)
+        for section, total in zip(sections, (15, 22)):
+            author = section.splitlines()[0]
+            rows = re.findall(r"^\| (\w+) \| (\d+)–(\d+) \| (.*)$", section, re.M)
+            self.assertEqual([int(ch) for ch, *_ in rows if ch.isdigit()], list(range(1, total + 1)))
+            if total == 22:
+                self.assertEqual([(key, lo, hi) for key, lo, hi, _ in rows[total:]],
+                                 [("Conclusion", "301", "304"), ("A", "305", "308"), ("B", "309", "337")])
+            for chapter, lo, hi, links in rows:
+                jobs = re.findall(r"skills/(aops-[a-z-]+)/", links)
+                self.assertTrue(jobs, chapter)
+                self.assertEqual(len(jobs), len(set(jobs)))
+                for job in jobs:
+                    text = (SKILLS / job / "SKILL.md").read_text()
+                    spans = re.findall(re.escape(author) + r", PDF pp\. (\d+)–(\d+)", text)
+                    self.assertTrue(any(int(a) <= int(hi) and int(b) >= int(lo) for a, b in spans),
+                                    (author, chapter, job))
+
+    def test_lookup(self):
+        for phrase, target in [("EVENT source", "wake"), ("refund-nonsense", None),
+                               ("prompt revisions", "prompt-regression")]:
+            result = self.run_script(RUN, "--find", phrase, success=bool(target))
+            if target:
+                self.assertIn(target, [row.split()[0] for row in result.splitlines()])
+        self.run_script(RUN, "--find", " ", success=False)
+        self.run_script(RUN, "--find", "source", "--studio", success=False)
+        for key in ["aops-verify", "$aops-verify", "verify"]:
+            self.assertEqual(json.loads(self.run_script(RUN, key, "--studio"))["id"], "aops-verify")
 
     def test_invalid_input(self):
         for arg in ("../install.py", "unknown", "--studio"):
@@ -73,7 +107,7 @@ class BundleTests(unittest.TestCase):
         collision.unlink()
         self.run_script(install)
         self.assertIn("0 skill links changed", self.run_script(install))
-        self.assertEqual(len(list(folder.iterdir())), 31)
+        self.assertEqual(len(list(folder.iterdir())), 1 + len(list(SKILLS.glob("aops-*"))))
         for entry in folder.iterdir():
             self.assertEqual(entry.resolve(), SKILLS / entry.name)
         self.assertIn("aops-repair", self.run_script(folder / "agent-ops/scripts/run.py", "repair", "--studio"))

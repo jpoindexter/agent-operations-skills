@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resolve ambiguous screen targets"
+  short_description: "Resolve ambiguous screen targets"
+  default_prompt: "Use $aops-ground to choose an accessibility tree, document structure or visual observation to identify a UI control reliably."

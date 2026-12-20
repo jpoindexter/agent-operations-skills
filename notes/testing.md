@@ -1,6 +1,6 @@
 # Verification
 
-Run `python3 tests.py` from the checkout. The tests use a temporary home. They check all card exports, references, runner links, invalid inputs, repeated installation, collision handling and removal. They do not execute live tools or models.
+Run `python3 tests.py` from the checkout. The tests use a temporary home. They check all card exports, reference ranges, chapter-to-procedure intersections, search, runner links, invalid inputs, repeated installation, collision handling and removal. They do not execute live tools or models.
 
 To evaluate new instructions, give a separate reviewer a task without the expected route. Keep the following acceptance checks out of the worker's request.
 

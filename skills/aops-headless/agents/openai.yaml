@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualify a noninteractive agent entry point"
+  short_description: "Qualify a noninteractive agent entry point"
+  default_prompt: "Use $aops-headless to check whether a previously interactive task can run without a terminal, desktop prompts or hidden session state."

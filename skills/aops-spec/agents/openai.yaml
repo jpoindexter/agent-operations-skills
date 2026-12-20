@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write a contract for a coding agent"
+  short_description: "Write a contract for a coding agent"
+  default_prompt: "Use $aops-spec to turn an engineering request into a small implementation brief with a falsifiable result and review boundaries."
