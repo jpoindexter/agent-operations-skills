@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coordinate independent work"
+  short_description: "Coordinate independent work"
+  default_prompt: "Use $aops-parallel to decide which tasks can run concurrently and how to reconcile partial results and competing edits."

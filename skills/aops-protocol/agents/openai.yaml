@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose an integration boundary"
+  short_description: "Choose an integration boundary"
+  default_prompt: "Use $aops-protocol to decide whether an agent needs a local function, a tool interface, a remote collaborator or a separate transaction boundary."

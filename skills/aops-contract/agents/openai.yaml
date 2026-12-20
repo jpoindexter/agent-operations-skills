@@ -1,0 +1,4 @@
+interface:
+  display_name: "Define an action contract"
+  short_description: "Define an action contract"
+  default_prompt: "Use $aops-contract to turn a capability into a narrowly scoped typed tool with verifiable success and failure results."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Package a reusable capability"
+  short_description: "Package a reusable capability"
+  default_prompt: "Use $aops-package to turn a recurring, demonstrated procedure into a discoverable skill and test when it should activate."

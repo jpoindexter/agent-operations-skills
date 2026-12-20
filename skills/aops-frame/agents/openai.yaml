@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frame the objective"
+  short_description: "Frame the objective for an agent task"
+  default_prompt: "Use $aops-frame to translate an open business goal into a verifiable agent assignment with a clear stopping point."

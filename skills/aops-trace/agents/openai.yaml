@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace an agent run"
+  short_description: "Trace an agent run for an agent task"
+  default_prompt: "Use $aops-trace to diagnose where an objective stalled or an apparent success lost its evidence."

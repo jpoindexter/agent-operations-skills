@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate provider fit"
+  short_description: "Evaluate provider fit for an agent task"
+  default_prompt: "Use $aops-provider to assess whether another model or adapter can handle a job within quality, cost and privacy constraints."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expose work and controls"
+  short_description: "Expose work and controls for an agent task"
+  default_prompt: "Use $aops-interface to design an agent experience that makes progress, intervention and genuine completion legible."

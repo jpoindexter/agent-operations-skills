@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deliver a software change"
+  short_description: "Deliver a software change"
+  default_prompt: "Use $aops-software to scope a software engineering agent from issue reproduction through an independently checked local patch."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decide what to host"
+  short_description: "Decide what to host for an agent task"
+  default_prompt: "Use $aops-platform to compare a small existing agent engine against framework adoption, managed execution or a self-hosted worker."

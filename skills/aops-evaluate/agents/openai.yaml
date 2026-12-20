@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design an agent evaluation"
+  short_description: "Design an agent evaluation"
+  default_prompt: "Use $aops-evaluate to build task-level evaluation cases that distinguish real outcomes, compliant alternatives and convincing false passes."

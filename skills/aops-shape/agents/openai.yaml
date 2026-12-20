@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose the control flow"
+  short_description: "Choose the control flow for an agent task"
+  default_prompt: "Use $aops-shape to decide between deterministic steps, a single decision maker and a coordinated agent team."

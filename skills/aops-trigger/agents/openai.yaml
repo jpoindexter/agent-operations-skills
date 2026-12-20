@@ -1,0 +1,4 @@
+interface:
+  display_name: "Separate consent from dispatch"
+  short_description: "Separate consent from dispatch"
+  default_prompt: "Use $aops-trigger to diagnose manual starts, duplicate schedule ticks and UI-dependent recurring execution."

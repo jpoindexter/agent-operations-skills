@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gate consequential actions"
+  short_description: "Gate consequential actions"
+  default_prompt: "Use $aops-gate to defend an agent tool boundary against prompt injection, revoked consent and cross-project actions."

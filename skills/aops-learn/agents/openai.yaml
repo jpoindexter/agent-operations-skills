@@ -1,0 +1,4 @@
+interface:
+  display_name: "Improve a procedure safely"
+  short_description: "Improve a procedure safely"
+  default_prompt: "Use $aops-learn to turn recurring failures into a versioned skill change with promotion and rollback criteria."

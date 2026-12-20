@@ -1,0 +1,4 @@
+interface:
+  display_name: "Optimize verified work"
+  short_description: "Optimize verified work for an agent task"
+  default_prompt: "Use $aops-optimize to improve measured throughput, cost or latency while preserving outcomes and permissions."

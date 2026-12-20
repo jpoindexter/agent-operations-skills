@@ -1,0 +1,4 @@
+interface:
+  display_name: "Transfer ownership"
+  short_description: "Transfer ownership for an agent task"
+  default_prompt: "Use $aops-handoff to delegate bounded work between agents without losing context or creating duplicate owners."

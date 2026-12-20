@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repair a failed result"
+  short_description: "Repair a failed result for an agent task"
+  default_prompt: "Use $aops-repair to design a bounded correction after an independent check rejects a candidate."

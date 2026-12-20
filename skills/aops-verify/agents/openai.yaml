@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify a delivered result"
+  short_description: "Verify a delivered result"
+  default_prompt: "Use $aops-verify to audit one claimed completion against its saved artifact, evidence and permitted effects."

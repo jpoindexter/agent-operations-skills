@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Operations"
+  short_description: "Route an agent project to its next verifiable job"
+  default_prompt: "Use $agent-ops to choose the next safe, verifiable step for this agent project."

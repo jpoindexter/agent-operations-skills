@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze business records"
+  short_description: "Analyze business records for an agent task"
+  default_prompt: "Use $aops-research to answer a business question using a collection of unstructured records with traceable evidence and sampling checks."

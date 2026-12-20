@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose eligible work"
+  short_description: "Choose eligible work for an agent task"
+  default_prompt: "Use $aops-prioritize to select the next useful action when goals compete, information is missing or one path is blocked."

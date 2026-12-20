@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify interface actions"
+  short_description: "Verify interface actions for an agent task"
+  default_prompt: "Use $aops-ui-action to design or assess bounded computer-use actions when an approved direct API is unavailable."

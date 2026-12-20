@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check media evidence"
+  short_description: "Check media evidence for an agent task"
+  default_prompt: "Use $aops-multimodal to handle document images, screenshots or live voice turns with uncertain recognition and interruptions."

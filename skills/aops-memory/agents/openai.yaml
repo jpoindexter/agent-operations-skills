@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scope durable memory"
+  short_description: "Scope durable memory for an agent task"
+  default_prompt: "Use $aops-memory to manage agent memories and retrieval across projects, corrections and source revocation."

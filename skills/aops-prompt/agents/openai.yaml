@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make prompts testable"
+  short_description: "Make prompts testable for an agent task"
+  default_prompt: "Use $aops-prompt to version an agent instruction and separate trusted task constraints from untrusted source data."

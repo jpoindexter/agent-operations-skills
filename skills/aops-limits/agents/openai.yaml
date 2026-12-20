@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bound execution"
+  short_description: "Bound execution for an agent task"
+  default_prompt: "Use $aops-limits to set time, token, cost, repetition and cancellation limits for a running agent."

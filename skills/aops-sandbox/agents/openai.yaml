@@ -1,0 +1,4 @@
+interface:
+  display_name: "Constrain code execution"
+  short_description: "Constrain code execution for an agent task"
+  default_prompt: "Use $aops-sandbox to define an isolated workspace for agent-generated commands, scripts and tests."

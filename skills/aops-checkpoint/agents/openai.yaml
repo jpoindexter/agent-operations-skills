@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recover interrupted work"
+  short_description: "Recover interrupted work for an agent task"
+  default_prompt: "Use $aops-checkpoint to resume a durable workflow after a crash, ambiguous tool response or failed handoff without duplicating side effects."

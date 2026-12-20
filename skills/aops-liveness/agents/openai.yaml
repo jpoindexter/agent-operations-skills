@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monitor long-running jobs"
+  short_description: "Monitor long-running jobs"
+  default_prompt: "Use $aops-liveness to detect stuck workers and shut down safely without competing owners or repeated work."

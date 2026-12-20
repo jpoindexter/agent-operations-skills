@@ -1,0 +1,4 @@
+interface:
+  display_name: "Select working context"
+  short_description: "Select working context for an agent task"
+  default_prompt: "Use $aops-context to trim agent context without dropping current constraints, source versions or unresolved work."
